@@ -2,8 +2,8 @@
 
   - use `-f base.ext` to query or install package file `base.ext`
   - use `-c cmdname` to query or install command `\cmdname`
-  - use `-e envname` to query or install environment `\envname`
-  - accept multiple names in `query` and` `install` actions
+  - use `-e envname` to query or install environment `envname`
+  - accept multiple names in `query` and `install` actions
   - return multiple matches in `query` and `install` actions
   - move `comapre` and `generate` actions to `tfpbuild.lua`
   - add `check` and `save` actions to `tfpbuild.lua`
