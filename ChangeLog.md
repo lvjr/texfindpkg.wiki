@@ -1,3 +1,17 @@
+# 2024-11-22: Version 2024A
+
+This release mainly focuses on helping package writers to install a minimal TeXLive distribution with all package dependencies resolved,
+which is useful for them to run regression tests with GitHub Actions.
+
+- use default extension `.sty` in `-f` option
+- add `-p` option for querying all files in a package
+- add `-i` option for reading arguments from a file
+- add `-o` option for writing dependent list to a file
+- record and print full dependent list of packages
+- sort package lists before printing them
+- ignore commands from package options (#7)
+- give better message when all are installed (#10)
+
 # 2023-05-05: Version 2023E
 
   - use `-f base.ext` to query or install package file `base.ext`
