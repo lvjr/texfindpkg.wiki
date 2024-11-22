@@ -16,7 +16,7 @@ which is useful for them to run regression tests with GitHub Actions.
 
   - use `-f base.ext` to query or install package file `base.ext`
   - use `-c cmdname` to query or install command `\cmdname`
-  - use `-e envname` to query or install environment `envname`
+  - use `-e envname` to query or install environment `{envname}`
   - accept multiple names in `query` and `install` actions
   - return multiple matches in `query` and `install` actions
   - move `comapre` and `generate` actions to `tfpbuild.lua`
